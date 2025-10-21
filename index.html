@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Generation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">QR Generator</div>
+        <nav class="nav">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to QR Code Generator</h1>
+        <p>Your gateway to stunning and QR Code Generator.</p>
+       
+        <!-- New button to open index.html -->
+        <button onclick="openIndex()">Generate QR</button>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We combine creativity with innovation to build qr codes</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-card">
+            <h3>Web Design</h3>
+            <p>Crafting bespoke, modern designs.</p>
+        </div>
+        <div class="service-card">
+            <h3>Development</h3>
+            <p>Building robust and efficient solutions.</p>
+        </div>
+        <div class="service-card">
+            <h3>Branding</h3>
+            <p>Elevate your brand with unique strategies.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="handleSubmit(event)">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 qr-generations.in All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
